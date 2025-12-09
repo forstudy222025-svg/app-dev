@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'second_page.dart'; // تأكد أن المسار صحيح
+import 'second_page.dart';
 
 class HomePage extends StatefulWidget {
   @override
